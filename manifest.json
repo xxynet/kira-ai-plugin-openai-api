@@ -1,7 +1,8 @@
 {
   "display_name": "OpenAI API",
   "plugin_id": "openai-api",
-  "version": "1.1.0",
+  "version": "1.1.1",
+  "icon": "icon.svg",
   "core_version": ">=3.0.0-alpha.1,<4.0.0-alpha.1",
   "author": "xxynet",
   "description": "Expose KiraAI providers as an OpenAI-compatible API endpoint for external tools",

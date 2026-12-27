@@ -159,7 +159,7 @@ def test_model_picker_migrates_old_default_without_changing_unrelated_fields(plu
 
 def test_v3_manifest_rejects_v2_and_v4_prereleases():
     manifest = json.loads((PLUGIN_ROOT / "manifest.json").read_text(encoding="utf-8"))
-    assert manifest["version"] == "1.1.0"
+    assert manifest["version"] == "1.1.1"
     supported = SpecifierSet(manifest["core_version"], prereleases=True)
     assert all(v in supported for v in ("3.0.0-alpha.1", "3.0.0-rc.1", "3.0.0", "3.1.0"))
     assert all(v not in supported for v in ("2.34.8", "4.0.0-alpha.1", "4.0.0"))
